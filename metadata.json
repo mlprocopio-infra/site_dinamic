@@ -1,0 +1,6 @@
+{
+  "name": "Grupo Dinamic",
+  "description": "Hub central direcionador e portal corporativo do Grupo Dinamic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
